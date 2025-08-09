@@ -1,0 +1,933 @@
+/* change defult font size for rem and root  */
+html{
+    font-size: 10px;
+    scroll-behavior: smooth; /* for smooth scroll */
+}
+
+/* default css */
+*{
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;  
+
+}
+
+/* root value for portfolio */
+:root {
+
+    --common-font-family: "Urbanist", sans-serif;
+    --background-color: #F7F8FF;
+    --pure-white: #FFF;
+    --pure-black: #000000;
+    --light-white: #eee;
+    --primary-color: #5777FF;
+    --hover-primary: #05100B;
+    --text-primary:#666666;
+    --title-primary:#05100B;
+    --bg-primary: #F2F4FF;
+    --bg-secondary:#F9FAFF;
+    --border-primary:#0000000D;
+    --border-secondary: #66666633;
+    --rgba-1:#FFFFFF12;
+    --fw-regular: 600;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+    --fs-body: 1.8rem;
+    --fs-p: 1.8rem;
+    --fs-h1: 6rem;
+    --fs-h2: 5rem;
+    --fs-h3: 3.8rem;
+    --fs-h5: 2.4rem;
+    --fs-h6: 2rem;
+    --fs-b1: 1.4rem;
+    --fs-b2: 1.6rem;
+    --fs-b3: 1.8rem;
+    --transition-1: all 0.3s ease-out 0s;
+}
+
+
+/* all element default */
+body{
+    font-family: var(--common-font-family);
+    line-height: 1.5;
+    font-weight: var(--fw-regular);
+    font-size: var(--fs-body);
+    background-color: var(--background-color);
+
+}
+
+/* for all heading tags */
+.h1,.h2,.h3,.h4,.h5,.h6,h1,h2,h3,h4,h5,h6{
+    color: var(--title-primary);
+    margin-top: 0;
+
+}
+
+/* for heading used in headind */
+h1,h2,h3,h5{
+    font-weight: var(--fw-bold);
+    line-height: 1.3;
+}
+
+h1{
+    font-size:var(--fs-h1);
+
+}
+
+h2{
+    font-size:var(--fs-h2);
+    
+}
+h3{
+    font-size:var(--fs-h3);
+    
+}
+h5{
+    font-size:var(--fs-h5);
+    
+}
+
+/* p tag style */
+p{
+    font-size: var(--fs-p);
+    font-weight: var(--fw-regular);
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+/* change the default align by bootstrap it has misalignment */
+ul{
+    padding-left: 0;
+    margin-bottom: 0;
+
+}
+
+/* custom html tag */
+.mb-30{
+    margin-bottom: 3rem;
+
+}
+
+/* navbar */
+nav{
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    
+}
+
+/* in large screen */
+.navbar .nav-menu .nav-item a{
+    font-size: var(--fs-p);
+    font-weight: var(--fw-medium);
+    padding: 2.2rem 2rem;
+    /* transition: all 2s linear; */
+}
+
+.navbar .nav-menu .nav-item a:hover{
+    color: var(--primary-color) !important ;
+    transition: all 0.2s linear;
+}
+
+.navbar .nav-menu .nav-item a:active{
+    transform: scale(0.5);
+    transition: all 0.7s linear;
+}
+/* for other devices size */
+/* menu btn  */
+.navbar .fa-solid.fa-bars{
+    font-size: 2rem;
+    padding: 0.5rem;
+}
+
+
+/* close btn in menu */
+.offset-close-btn{
+    width: 4rem;
+    height: 4rem;
+    background-color: var(--primary-color);
+}
+/* close btn hover */
+.offset-close-btn:hover{
+    transform:scale(1.05) ;
+    transition: 500ms;
+}
+/* close btn active  */
+.offset-close-btn:active{
+    transform:scale(0.8) ;
+    transition: 500ms;
+}
+/* close btn icon */
+.offset-close-btn .fa-close{
+    font-size: 2rem;
+}
+
+.offcanvas-main-title{
+    margin-bottom: 2rem;
+}
+
+.offcanvas-backdrop.show{
+    height: 100%;
+}
+
+.mobile-nav-menu ul li{
+    border-bottom: 0.1rem solid var(--border-primary);
+}
+
+.mobile-nav-menu>ul>li:first-child>a{
+    border: top 0;
+}
+
+.mobile-nav-menu ul li a{
+    padding: 1rem 0;
+    border-top: 0.1rem solid var(--rgba-1);
+    font-size: var(--fs-b2);
+    font-weight: var(--fw-medium);
+}
+
+.offcanvas-contact ul li:not(:last-child){
+    margin-bottom: 2rem;
+}
+.offcanvas-contact-icon{
+    width: 4rem;
+    height: 4rem;
+    border:0.1rem solid var(--border-secondary);
+    transition: var(--transition-1);
+}
+
+.offcanvas-contact-icon i{
+    width: 1.5rem;
+    font-size: var(--fs-b1);
+    color: var(--primary-color);
+}
+
+.offcanvas-contact-text a{
+    font-size: var(--fs-b2) ;
+}
+
+.offcanvas-social{
+    margin-bottom: 4rem;
+
+}
+
+.offcanvas-social ul li:not(:last-child){
+    margin-right: 0.5rem;
+}
+
+.offcanvas-social ul li a{
+    width: 4rem;
+    height: 4rem;
+    background-color: #EAEEFF;
+    color:var(--primary-color);
+    font-size: var(--fs-b2);
+}
+
+.sidenav-brands{
+    color: var(--primary-color);
+}
+
+.sub-foll{
+    background-color: #EAEEFF;
+    color:var(--primary-color);
+    border-radius: 100%;
+}
+
+.offcanvas-social ul li a:hover{
+    background-color: var(--primary-color);
+    transition: 0.3s;
+
+}
+
+.offcanvas-social ul li a:hover i{
+    color: white;
+}
+
+.offcanvas-social ul li a:active{
+    transform: scale(0.9);
+    transition: 200ms;
+}
+
+.navbar .nav-button{
+    font-size: var(--fs-b1);
+    padding: 1.5rem 1.3rem 1.5rem 3rem ;
+    transition: 0.3s linear;
+    border-radius: 3rem;
+    font-weight: var(--fw-medium);
+    background-color: var(--primary-color);
+    gap: 0.8rem;
+    height: fit-content;
+    margin: 0px;
+    
+}
+
+.navbar .nav-button:hover {
+    transform: scale(1.05);
+    
+}
+
+.navbar .nav-button:active {
+    transform: scale(0.8);
+    
+}
+
+.navbar .nav-button .icon-box{
+    transition: var(--transition-1);
+    transform: rotate(-45deg);
+
+}
+
+.navbar .nav-button .icon-box svg{
+    width: 2rem;
+    height: 2rem;
+    stroke: var(--pure-white);
+    fill: none;
+}
+
+
+.navbar .nav-button .icon-first,.navbar .nav-button .icon-second{
+    transition: var(--transition-1);
+}
+
+.navbar .nav-button .icon-second{
+    transform: translateX(0%);
+}
+
+.navbar .nav-button:hover .icon-first{
+    transform: translateX(180%);
+}
+
+.navbar .nav-button:active .icon-second{
+    transform: translateX(180%);
+}
+
+.btn-primary{
+    background-color: var(--primary-color);
+    border:none;
+}
+
+.btn-primary:hover{
+    transform: scale(1.05);
+    transition: all 500ms linear;
+    background-color: var(--primary-color);
+    border:none;
+}
+
+.btn-primary:active{
+    background-color: var(--primary-color);
+    transform: scale(0.7);
+    transition: all 500ms linear;
+}
+
+/* hero section  */
+.hero-section{
+    padding-top: 10rem;
+    padding-bottom: 20rem;
+    
+}
+
+
+/* hero section padding  */
+.hero-section .row>*{
+    padding-right:0 !important;
+    padding-left:0 !important;
+}
+
+/* line spacing */
+.hero-banner-content .hero-banner-title{
+    line-height: 1.4;
+    font-size: var(--fs-h1);
+    z-index: 10;
+}
+
+/* Name with backgroud */
+.headline-text{
+    background-color: var(--primary-color);
+    padding: 1.2rem 3.5rem;
+    font-weight: var(--fw-medium);
+    font-size: var(--fs-h2);
+    z-index: 10;
+
+}
+
+/* hero title text */
+.hero-banner-description{
+    font-size: var(--fs-h5);
+    font-size: var(--fw-medium);
+    letter-spacing: 0.24rem;
+    margin: 2rem 0 5rem 0;
+}
+
+/* hero btn bg */
+.hero-btn-circle svg{
+    width: 1.7rem;
+    height: 1.7rem;
+    fill: var(--pure-white);
+}
+
+/* hero btn */
+.hero-btn{
+    background-color: var(--primary-color);
+    font-size: var(--fs-b3);
+    padding:1.5rem 3rem;
+    transition: all 0.3s linear;
+    border-radius: 3rem;
+    font-weight: var(--fw-medium);
+}
+/* Name bg */
+.hero-btn-circle{
+    width: 6rem;
+    height: 6rem;
+    transition: all 0.3s ease;
+}
+
+/* hire me btn */
+.hero-btn{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0.6rem 0.6rem 0.8rem 0  #0A322033;
+    margin: 2px;
+}
+
+/* hover in hire me btn */
+.hero-btn:hover{
+    transform: scale(1.05);
+    transition: 500ms;
+}
+
+/* active in hire me btn */
+.hero-btn:active{
+    transform: scale(0.7);
+    transition: 500ms;
+}
+
+/* ring shape */
+.hero-section .hero-banner-shape-1{
+    width: 3rem;
+    top: 35rem;    
+    inset-inline-end:15rem ;
+    z-index:9;
+
+}
+
+/* arrow shape iamge */
+.hero-section .hero-banner-shape-2{
+    top: 26rem;    
+    inset-inline-end:40rem;
+    z-index: 9;
+
+}
+
+/* animation for ring shape  */
+.hero-section .hero-banner-shape-1 img{
+    animation:toptobottom 4s alternate infinite;
+
+}
+
+/*keyframe for ring shape */
+@keyframes toptobottom {
+    0% {
+        transform: translateY(0rem) ;
+    }
+    100% { 
+        transform: translateY(2rem) ;
+    }
+
+}
+
+/* animation for arrow shape  */
+.hero-section .hero-banner-shape-2 img{
+    animation:lefttoright 4s alternate infinite;
+}
+
+/*keyframe for arrow shape */
+
+@keyframes lefttoright {
+    0% {
+        transform: translateX(0rem);
+    }
+    100%{
+        transform: translateX(-2rem);
+    }
+}
+
+.hero-section .hero-banner-shape-3{
+    width: 15rem;
+    height: 6.2rem;
+    inset-inline-start: 35%;
+}
+
+.hero-social{
+    margin-top: 6rem;
+    gap: 2rem;
+}
+
+.hero-social a{
+    color: var(--primary-color);
+    width: 4.8rem;
+    height: 4.8rem;
+    font-size: var(--fs-b3);
+    background-color: #EAEEFF;
+    z-index: 100;
+    transition: 0.3s;
+}
+
+.hero-social a:hover{
+    background-color: var(--primary-color);
+    color: var(--pure-white);
+}
+
+.hero-social li:active{
+    transform: scale(0.9);
+    transition: 0.3s all linear;
+}
+
+.hero-banner-image-div{
+    margin-top: -36rem;
+    position: relative;
+    
+}
+
+.banner-exp-div{
+    background-color: var(--primary-color);
+    inset-inline-end: 35rem;
+    top: 50%;
+    height: 18rem;
+    width: 14rem;
+    padding: 3.2rem 2.6rem 3.5rem 2.6rem;
+    transform: translateY(-50%);
+    box-shadow: 0.6rem 0.6rem 0.8rem 0  #0A322033;
+}
+
+.banner-exp-title{
+    font-size: 4.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.banner-exp-div p{
+    font-size: var(--fs-b2);
+    font-weight: var(--fw-bold);
+    line-height: 2.2rem;
+    color: var(--pure-white);
+}
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+
+/* Section 2 */
+.acheivement-section{
+    background-color: var(--bg-primary);
+    padding: 11rem 0;
+    margin-top: -29rem;
+
+}
+
+.inner-counter-content{
+    max-width: 34.5rem;
+    margin: 0 auto;
+}
+
+.counter-title{
+    font-size: 8rem;
+    background-image: linear-gradient(0deg,var(--primary-color) 65%, var(--primary-color) 80%);
+    /* -webkit-text-fill-color: #F2F4FF;
+    background-clip: text ;
+    -webkit-text-stroke:0.2rem transparent;
+    line-height: 1; */
+}
+
+.counter-content-wrapper{
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.counter-content-wrapper .text-white {
+    min-width: 100px;
+    border-radius: 0.5rem;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+/* ABOUT ME section 3 */
+
+.about-me-section{
+    padding-top: 11rem;
+    padding: 11rem;
+}
+
+.about-me-section .wrapper-subtitle, .services-section, .experience-section, .portfolio-section, .contant-wrapper-subtitle{
+    font-size: 2rem;
+    font-weight: var(--fw-semibold);
+    letter-spacing: 0.2rem;
+    color: var(--primary-color);
+    margin-bottom: 1.2rem;
+}
+
+.about-me-section .wrapper-subtitle img{
+    width: 3rem;
+}
+
+.about-me-section .about-me-description{
+    max-width: 91.2rem;
+    margin:0 auto ;
+}
+
+.about-me-section .about-me-description p{
+    font-size: 2.2rem;
+    font-weight: var(--fw-medium);
+    line-height: 1.6;
+}
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+
+/* SKILLS SECTION SECTION 4 */
+
+.skill-section{
+    padding-top: 14rem;
+    padding-bottom: 10rem;
+}
+
+.skill-item-div{
+    background-color: var(--pure-white);
+    padding: 4rem;
+    border-radius: 0.4rem;
+    border: 0.1rem solid transparent;
+    transition: 0.3s;
+
+}
+
+.skill-item-div:hover{
+    border-color: var(--primary-color);
+}
+
+.skill-item-div .skill-item-top{
+    gap:2rem;
+    margin-bottom: 4rem;
+}
+
+.skill-item-top .skill-item-icon{
+    width: 5.5rem;
+    height: 5.5rem;
+    background-color: var(--primary-color);
+}
+
+.skill-item-top .skill-item-icon img{
+    height: 3.4rem;
+}
+
+.skill-item-bottom .skill-item-description{
+    margin-bottom: auto4.8rem;
+}
+
+.skill-item-bottom .skill-item-progress{
+    margin-top: 2rem;
+}
+
+.skill-item-progress .progress{
+    height: 0.6rem;
+    background-color: var(--light-white);
+    border-radius: 1rem;
+}
+
+.skill-item-progress .progress .progress-number{
+    position: absolute;
+    top: -2.8rem;
+    inset-inline-end: 0;
+    font-size: 1.6rem;
+    font-weight: var(--fw-bold);
+    color: var(--title-primary);
+}
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+/* Service Section 5 */
+
+.services-section{
+    padding-top: 11rem;
+    padding-bottom: 11rem;
+    background-color: var(--bg-primary);
+}
+
+.services-section .section-wrapper-div{
+    margin-bottom:4rem ;
+
+}
+
+.services-section .section-subtitle img{
+    width: 3rem;
+
+}
+
+.services-item{
+    background-color: var(--pure-white);
+    padding: 4rem;
+    border-radius: 0.4rem;
+    transition: all 0.3s;
+    border: 0.1rem solid transparent;
+    width: auto;
+}
+
+.services-item:hover{
+    border-color: var(--primary-color);
+}
+
+.services-title{
+    margin-bottom: 5rem;
+}
+
+.services-title p{
+    color: var(--title-primary);
+    font-size: var(--fw-bold);
+    font-weight: var(--fs-b3);
+}
+
+.services-icon{
+    margin-bottom: 5.3rem;
+}    
+
+.services-icon img{
+    height: 5.7rem;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+/* Contact Section 6 */
+
+.contact-section{
+    padding-top: 11rem;
+    padding-bottom: 11rem;
+}
+
+.contact-wrapper-div .section-subtitle{
+    font-size: var(--fs-h6);
+}
+
+.contact-wrapper-div .section-subtitle img{
+    width: 3rem;
+}
+
+.contact-wrapper-div .section-title-wrapper{
+    margin-bottom: 3rem;
+}
+
+.contact-section .contact-list .contact-list-item{
+    gap: 2.5rem;
+}
+
+.contact-section .contact-list .contact-list-item:not(:last-child){
+    margin-bottom: 3rem;
+}
+
+.contact-section .contact-list .contact-icon-div span{
+    width: 6rem;
+    height: 6rem;
+    background-color: var(--primary-color);
+    transition: 0.5s;
+    color: var(--pure-white);
+
+}
+
+.contact-section .contact-list .contact-icon-div span:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+
+}
+
+.contact-section .contact-list .contact-list-content span{
+    font-size: 1.7rem;
+    margin-bottom: 1rem;
+    line-height :1.2rem; 
+    color: var(--text-primary);
+}
+
+.contact-section .contact-list .contact-list-content h6{
+    font-size: 2.2rem;
+}
+
+.contact-section .contact-form{
+    background-color: var(--pure-white);
+    padding: 5rem;
+    border-radius: 0.4rem;
+    box-shadow: 0 0.1rem 0.75rem #00000025;
+}
+
+.contact-section .contact-form .contact-form-input input, .contact-section .contact-form .contact-form-input textarea{
+    width: 100%;
+    height: 6.5rem;
+    outline: 0;
+    border: 0;
+    padding: 0 2.5rem ;
+    background-color: var(--bg-secondary);
+    box-shadow: 0 0.1rem 0.75rem #0000003c;
+    border-radius: 1rem;
+}
+
+.contact-section .contact-form .contact-form-input textarea{
+    height: 16rem;
+    padding: 2.3rem 2.5rem;
+    resize: none;
+}
+
+.contact-section .contact-form .contact-form-button button{
+    font-size: 1.8rem;
+    color: var(--pure-white);
+    padding: 1.5rem 3rem;
+    height: 6rem;
+   font-weight: var(--fw-medium);
+   background-color: var(--primary-color);
+   outline: 0;
+   cursor: pointer;
+   transition: 0.5s;
+}
+
+.contact-section .contact-form .contact-form-button button:hover{
+    transform: scale(1.03);
+    transition: 0.3s all linear;
+}
+
+.contact-section .contact-form .contact-form-button button:active{
+    transform: scale(0.9);
+    transition: 0.3s all linear;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+/* Footer Section */
+
+.footer-section{
+    background-color: var(--bg-primary);
+    border-top: 0.1rem solid var(--border-primary);
+    padding: 6rem 0 5rem;
+
+}
+
+.footer-section .footer-links-list{
+    display: flex;
+    gap: 2rem 5rem;
+}
+
+.footer-section .footer-links-list li a{
+    font-size: 2rem ;
+    font-weight: var(--fw-medium);
+    color: var(--text-primary);
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.footer-section .footer-links-list li a:hover{
+    color: var(--primary-color);
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------- */
+
+
+/* media queries */
+
+/* laptop */
+
+@media (min-width: 991px){
+    /* navbar */
+    .offcanvas-backdrop.fade{
+        opacity: 0 !important;
+    }
+}
+
+/* Big Desktops */
+
+@media (max-width: 1439px){
+    /* navbar */
+    .navbar .nav-menu .nav-item a{
+        padding: auto 1rem;
+    }
+
+    /* section 2 */
+    .acheivement-section{
+        margin-top: -10rem;
+        padding-top: 10rem 0 6rem;
+    }
+
+    /* section 3 */
+    .about-me-section{
+        padding-top: 6rem;
+    }
+
+    /* remaening sections */
+    .skill-section .services-section .contact-section{
+        padding-top: 6rem;
+        padding: 6rem;
+    }
+
+    /* contact section */
+    .contact-section .contact-form{
+        margin-inline-start: 0;
+    }
+}
+
+/* mobile media queries */
+
+@media (max-width:600px) {
+    :root{
+        --fs-h1:5.2rem;
+        --fs-h2:4rem;
+
+        
+    }
+
+    .hero-section .hero-banner-shape-2{  
+        inset-inline-end:0.5rem;
+        z-index: 0;
+    }
+    .hero-section .hero-banner-shape-1{
+        width: 2rem;
+        top: 45rem;    
+    }
+
+
+    /* Section 1 hero section */
+    .hero-section{
+        padding-top: 11rem;
+    }
+    
+    .hero-banner-description{
+        font-size: 2.2rem;
+        margin: 2rem 0 3rem 0;
+    }
+
+    .hero-section .hero-banner-shape-1 , .hero-section .hero-banner-shape-2 , .hero-section .hero-banner-shape-3{
+        display: none ;
+    }
+
+    /* section-3 about me */
+    .about-me-section .about-me-description p{
+        font-size: 1.8rem;
+    }
+    
+    /* contact section */
+    .contact-section .contact-list .contact-list-content h6{
+        font-size: 1.8rem ;
+    }
+
+    .contact-section .contact-form{
+        padding:5rem 2rem;
+    }
+
+    .contact-section .contact-form .contact-form-button button{
+        font-size: 1.6rem ;
+        padding: 1rem 3rem ;
+        height: 5rem;
+    }
+    
+    /* footer section */
+    .footer-copyright-div p{
+        margin-bottom: 0px;
+    }
+
+    .footer-links-list{
+        display: flex;
+        flex-direction: column;
+
+    }
+}
+
